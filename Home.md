@@ -13,7 +13,7 @@ RAJA Tutorial:
 BVH Construction Prime
 * https://mclarsen.github.io/bvh_primer.html
 
-### Bernstein Polynomials, etc Info
+### Bernstein Basis Info
 
 De Casteljau Subdivision Algorithm:
 * https://en.wikipedia.org/wiki/De_Casteljau%27s_algorithm
