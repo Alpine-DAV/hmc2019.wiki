@@ -26,3 +26,6 @@ A demo of a cubic Bézier curve (which uses the Bernstein basis):
  
 Introduction to Bernstein Polynomials:
 * http://graphics.cs.ucdavis.edu/education/CAGDNotes/Bernstein-Polynomials/Bernstein-Polynomials.html
+
+Devil Ray-Like BVH:
+* https://github.com/LLNL/axom/tree/develop/src/axom/spin/internal/linear_bvh
