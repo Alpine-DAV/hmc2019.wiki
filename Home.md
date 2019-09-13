@@ -1,7 +1,19 @@
 Useful Links:
 
+### RAJA Programming model
+
+RAJA Docs:
+* https://raja.readthedocs.io/en/master/index.html
+
+RAJA Tutorial:
+* https://raja.readthedocs.io/en/master/tutorial.html
+
+### Bounding Volume Hierarchy Info
+
 BVH Construction Prime
 * https://mclarsen.github.io/bvh_primer.html
+
+### Bernstein Polynomials, etc Info
 
 De Casteljau Subdivision Algorithm:
 * https://en.wikipedia.org/wiki/De_Casteljau%27s_algorithm
