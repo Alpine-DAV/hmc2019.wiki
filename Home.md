@@ -13,7 +13,7 @@ RAJA Tutorial:
 
 ### Bounding Volume Hierarchy Info
 
-BVH Construction Prime
+BVH Construction Primer
 * https://mclarsen.github.io/bvh_primer.html
 
 ### Bernstein Basis Info
