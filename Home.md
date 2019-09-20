@@ -5,7 +5,7 @@
 
 HPC Explainers from our last clinic:
 
-https://github.com/Alpine-DAV/hmc2017/wiki/LLNL-HPC-Inf
+https://github.com/Alpine-DAV/hmc2017/wiki/LLNL-HPC-Info
 
 (Should apply, except we will use a different shared "group")
 
