@@ -1,5 +1,15 @@
 # Useful Links:
 
+### LLNL HPC Tutorials and Docs
+
+
+HPC Explainers from our last clinic:
+
+https://github.com/Alpine-DAV/hmc2017/wiki/LLNL-HPC-Inf
+
+(Should apply, except we will use a different shared "group")
+
+
 ### RAJA Programming model
 
 RAJA Docs:
