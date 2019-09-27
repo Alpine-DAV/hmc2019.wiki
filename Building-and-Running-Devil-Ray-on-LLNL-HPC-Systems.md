@@ -1,0 +1,17 @@
+```
+git clone --recursive  ssh://git@cz-bitbucket.llnl.gov:7999/vis/devil_ray.git
+# if this fails, you may need to setup ssh keys -- ask us for help on process
+cd devil_ray
+# make a directory to build in
+mkdir build
+# get newer cmake
+module load cmake
+# ask for a batch node
+salloc -N 1
+# (wait for job to be allocated)
+# configure our build with pre-built dependencies
+cmake -C /usr/workspace/wsb/hmc_19/tpls/pascal_openmp/pascal83-toss_3_x86_64_ib-gcc@4.9.3-ascent.cmake ../src
+# build
+make
+# run tests (some may fail!)
+```
