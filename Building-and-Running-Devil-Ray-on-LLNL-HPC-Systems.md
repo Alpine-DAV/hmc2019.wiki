@@ -14,4 +14,5 @@ cmake -C /usr/workspace/wsb/hmc_19/tpls/pascal_openmp/pascal83-toss_3_x86_64_ib-
 # build
 make
 # run tests (some may fail!)
+make test
 ```
