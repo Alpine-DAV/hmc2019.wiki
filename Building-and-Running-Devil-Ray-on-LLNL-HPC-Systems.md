@@ -18,3 +18,8 @@ make
 # run tests (some may fail!)
 make test
 ```
+
+To enable logging and stats use the following during the cmake configure:
+```
+cmake -DENABLE_LOGGING=ON -DENABLE_STATS=ON -C /usr/workspace/wsb/hmc_19/tpls/pascal_openmp/pascal83-toss_3_x86_64_ib-gcc@4.9.3-ascent.cmake ../src
+```
