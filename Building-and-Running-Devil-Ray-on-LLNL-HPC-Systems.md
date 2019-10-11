@@ -5,7 +5,7 @@ git clone --recursive  ssh://git@cz-bitbucket.llnl.gov:7999/vis/devil_ray.git
 # if this fails, you may need to setup ssh keys -- ask us for help on process
 cd devil_ray
 # make a directory to build in
-mkdir build
+mkdir build && cd build
 # get newer cmake
 module load cmake
 # ask for a batch node
